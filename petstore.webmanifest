@@ -1,0 +1,20 @@
+{
+    "name":"My pet store PWA",
+    "short_name":"PetStore",
+    "description":"My online pet store",
+    "icons":[
+        {
+            "src":"icons/icon-192x192.png",
+            "sizes":"192x192",
+            "type":"image/png"
+        },
+        {
+            "src":"icons/icon-512x512.png",
+            "sizes":"512x512",
+            "type":"image/png"
+        }
+    ],
+    "start_url":"/index.html",
+    "display":"fullscreen",
+    "background_color":"#B12A34"
+}
